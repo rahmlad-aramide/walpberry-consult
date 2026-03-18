@@ -1,491 +1,657 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Walpberry Consulting Services Limited</title>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+<html lang="en" class="scroll-smooth">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+<?php include 'header.php'; ?>
+<body class="bg-white text-dark">
+    <?php require 'swiper-style.php'; ?>
+<?php include 'navigation.php'; ?>
+
+    <main>
+        <section class="swiper heroSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div
+                class="swiper-slide bg-cover bg-center"
+                style="
+                    background-image: url(&quot;https://public.readdy.ai/ai/img_res/0c40054014fcc6a02f828ddf5b36384b.jpg&quot;);
+                "
+                >
+                <div class="slide-overlay h-full flex items-center">
+                    <div class="container mx-auto px-8 md:px-6">
+                    <div class="max-w-3xl text-white">
+                        <span
+                        class="inline-block px-4 py-1 bg-primary/20 rounded-full text-blue-400 text-sm font-semibold mb-6 border border-primary/30"
+                        >
+                        Innovative IT Consulting
+                        </span>
+                        <h1 class="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                        Empowering Growth Through
+                        <span class="text-primary">Technology</span>
+                        </h1>
+                        <p class="text-xl text-gray-300 mb-10 leading-relaxed max-w-xl">
+                        Delivering world-class digital solutions tailored for the
+                        African business landscape. From legacy migration to modern
+                        engineering.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                        <a
+                            href="#services"
+                            class="bg-primary text-white px-8 py-4 rounded-button text-center font-semibold hover:bg-blue-600 transition-all"
+                            >Our Services</a
+                        >
+                        <a
+                            href="#contact"
+                            class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-button text-center font-semibold hover:bg-white/20 transition-all"
+                            >Contact Us</a
+                        >
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div
+                class="swiper-slide bg-cover bg-center"
+                style="
+                    background-image: url(&quot;https://images.unsplash.com/photo-1460925895917-afdab827c52f&quot;);
+                "
+                >
+                <div class="slide-overlay h-full flex items-center">
+                    <div class="container mx-auto px-8 md:px-6">
+                    <div class="max-w-3xl text-white">
+                        <span
+                        class="inline-block px-4 py-1 bg-primary/20 rounded-full text-blue-400 text-sm font-semibold mb-6 border border-primary/30"
+                        >
+                        Proprietary Products
+                        </span>
+                        <h2 class="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                        Innovating the
+                        <span class="text-primary">Future of Learning</span>
+                        </h2>
+                        <p class="text-xl text-gray-300 mb-10 leading-relaxed max-w-xl">
+                        Discover WalpExam and our School Management Systems—redefining
+                        how educational institutions manage assessments and records.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                        <a
+                            href="#products"
+                            class="bg-primary text-white px-8 py-4 rounded-button text-center font-semibold hover:bg-blue-600 transition-all"
+                            >Explore Products</a
+                        >
+                        <a
+                            href="#contact"
+                            class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-button text-center font-semibold hover:bg-white/20 transition-all"
+                            >Get a Demo</a
+                        >
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div
+                class="swiper-slide bg-cover bg-center"
+                style="
+                    background-image: url(&quot;https://images.unsplash.com/photo-1516321318423-f06f85e504b3&quot;);
+                "
+                >
+                <div class="slide-overlay h-full flex items-center">
+                    <div class="container mx-auto px-8 md:px-6">
+                    <div class="max-w-3xl text-white">
+                        <span
+                        class="inline-block px-4 py-1 bg-primary/20 rounded-full text-blue-400 text-sm font-semibold mb-6 border border-primary/30"
+                        >
+                        Enterprise Systems
+                        </span>
+                        <h2 class="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight mb-6">
+                        Scalable
+                        <span class="text-primary">ERP & ECM</span> Solutions
+                        </h2>
+                        <p class="text-xl text-gray-300 mb-10 leading-relaxed max-w-xl">
+                        Streamline your organizational workflows with our integrated
+                        management systems, designed for data accuracy and operational
+                        speed.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                        <a
+                            href="#products"
+                            class="bg-primary text-white px-8 py-4 rounded-button text-center font-semibold hover:bg-blue-600 transition-all"
+                            >View Ecosystem</a
+                        >
+                        <a
+                            href="#about"
+                            class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-button text-center font-semibold hover:bg-white/20 transition-all"
+                            >Learn More</a
+                        >
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next md:mr-4"></div>
+            <div class="swiper-button-prev md:ml-4"></div>
+        </section>
+
+        <section class="py-12 bg-surface">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div><h4 class="text-3xl font-bold text-primary">15+</h4><p class="text-gray-500">Years Experience</p></div>
+                    <div><h4 class="text-3xl font-bold text-primary">200+</h4><p class="text-gray-500">Clients Served</p></div>
+                    <div><h4 class="text-3xl font-bold text-primary">50+</h4><p class="text-gray-500">Tech Experts</p></div>
+                    <div><h4 class="text-3xl font-bold text-primary">100%</h4><p class="text-gray-500">Client Support</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services section -->
+        <section id="services" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center mb-20">
+                <h2 class="text-primary font-semibold tracking-wide uppercase text-sm mb-3">What We Do</h2>
+                <h3 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6">Expert Solutions for the Digital Age</h3>
+                <p class="text-lg text-slate-600 leading-relaxed">
+                    From conceptualization to deployment, we bridge the gap between complex ideas and seamless digital experiences.
+                </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
+                    <i class="ri-code-s-slash-line text-primary text-3xl group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Web Engineering</h4>
+                    <p class="text-slate-600 mb-6">High-performance, scalable web applications built with modern frontend frameworks and robust architectures.</p>
+                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
+                    Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
+                    <i class="ri-smartphone-line text-primary text-3xl group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Mobile Solutions</h4>
+                    <p class="text-slate-600 mb-6">Delivering seamless iOS and Android experiences through native and cross-platform mobile development.</p>
+                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
+                    Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
+                    <i class="ri-cloud-windy-line text-primary text-3xl group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Cloud Services</h4>
+                    <p class="text-slate-600 mb-6">Modernizing business infrastructure with secure, scalable, and cost-effective cloud deployments.</p>
+                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
+                    Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
+                    <i class="ri-bar-chart-box-line text-primary text-3xl group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Data Analytics</h4>
+                    <p class="text-slate-600 mb-6">Turning raw data into actionable business intelligence through advanced visualization and analysis.</p>
+                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
+                    Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
+                    <i class="ri-service-line text-primary text-3xl group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Technical Training</h4>
+                    <p class="text-slate-600 mb-6">Specialized training for ERP/ECM systems, technical documentation, and dedicated helpdesk support.</p>
+                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
+                    Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
+                    <i class="ri-shield-keyhole-line text-primary text-3xl group-hover:text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Security Systems</h4>
+                    <p class="text-slate-600 mb-6">Ensuring digital and physical safety through comprehensive surveillance and cybersecurity measures.</p>
+                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
+                    Learn More <i class="ri-arrow-right-line ml-2"></i>
+                    </a>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Products section -->
+        <section id="products" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-20">
+                <h2 class="text-primary font-semibold tracking-wider uppercase text-sm mb-3">Enterprise Suite</h2>
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-4">Scalable Products for Growth</h3>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Innovative, ready-to-deploy solutions engineered to streamline your business operations.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/8b550cad8c53f4fc562ca9b70db264a9.jpg" alt="E-commerce Platform" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">E-commerce Engine</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">A robust marketplace solution featuring integrated inventory management and secure payment gateways.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$1,400<span class="text-xs text-gray-400">/yr</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/43611587787cab12483be247f8debb62.jpg" alt="Loan Platform" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Fintech Suite</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">Advanced banking apps with seamless Budpay, eTranzact, and Remita integrations for instant processing.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$1,400<span class="text-xs text-gray-400">/yr</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/ddabb6fc77ca1a29f4643d8c4610d02a.jpg" alt="Logic Invoice" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Logic Invoice</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">Automated smart invoicing with real-time financial reporting and automated billing cycles.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$100<span class="text-xs text-gray-400">/mo</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/574585a8d8985f0c6c232eed9d6c47e4.jpg" alt="School Management" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">EduCore Portal</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">Complete institution management covering grades, attendance, and resource allocation.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$1,400<span class="text-xs text-gray-400">/yr</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/9d359bf884aa5ef6e77109b05c5b936b.jpg" alt="ECM" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Laserfiche ECM</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">Enterprise-grade content management tailored for the unique compliance needs of public and private sectors.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$150<span class="text-xs text-gray-400">/mo</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/e7a06c2e3008971343571f6dfbbf0206.jpg" alt="ERP" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">ERP Integration</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">Unified modules for Finance, HR, and Supply Chain, seamlessly synced with your existing EDMS/ECM.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$599<span class="text-xs text-gray-400">/mo</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/6ec008417ae50889e6377cb5ba6df295.jpg" alt="Project Management" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Project Pilot</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">High-efficiency task tracking and team collaboration tool built for agile engineering workflows.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Starts at</span>
+                        <span class="text-primary font-bold text-lg">$186<span class="text-xs text-gray-400">/mo</span></span>
+                        </div>
+                        <a href="/products.php" class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Details
+                        </a>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col bg-white rounded-lg shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 group">
+                    <div class="overflow-hidden rounded-t-lg h-48">
+                    <img src="https://public.readdy.ai/ai/img_res/20c94cb620aec9e7494c670295063f67.jpg" alt="Management Consulting" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Strategic Consulting</h4>
+                    <p class="text-gray-600 text-sm mb-6 flex-grow">Expert advisory services focusing on digital transformation and strategic implementation.</p>
+                    <div class="pt-4 border-t border-gray-50 flex items-center justify-between">
+                        <div class="flex flex-col">
+                        <span class="text-[10px] uppercase text-gray-400 font-bold">Estimate</span>
+                        <span class="text-primary font-bold text-lg">Custom</span>
+                        </div>
+                        <button class="bg-primary text-white px-5 py-2 rounded-button font-medium hover:bg-blue-700 transition-colors shadow-sm shadow-primary/20">
+                        Inquire
+                        </button>
+                    </div>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- About section -->
+        <section id="about" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-64 h-64 bg-primary/5 rounded-3xl -z-10"></div>
+                    <div class="absolute -bottom-4 -right-4 w-64 h-64 bg-secondary/10 rounded-3xl -z-10"></div>
+                    <img src="https://public.readdy.ai/ai/img_res/fd7108d26e12ee1a32733ebb93f0a3b9.jpg" 
+                        alt="Our Technical Leadership" 
+                        class="rounded-2xl shadow-2xl w-full object-cover">
+                    
+                    <div class="absolute bottom-8 left-8 bg-white p-6 rounded-xl shadow-lg border-l-4 border-primary">
+                    <p class="text-3xl font-bold text-gray-900">15+</p>
+                    <p class="text-sm text-gray-600 font-medium">Years of Engineering Excellence</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="text-primary font-semibold tracking-wider uppercase text-sm mb-3">About the Firm</h2>
+                    <h3 class="text-4xl font-extrabold text-gray-900 mb-8 leading-tight">
+                    Bridging the Gap Between <br/>
+                    <span class="text-primary">Vision and Execution</span>
+                    </h3>
+                    
+                    <div class="space-y-8">
+                    <div class="flex items-start space-x-5 group">
+                        <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-colors duration-300">
+                        <i class="ri-award-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Technical Mastery</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            Our foundation is built on award-winning engineering and industry-certified expertise, ensuring every solution is architected for scale and performance.
+                        </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-5 group">
+                        <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-colors duration-300">
+                        <i class="ri-team-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Collaborative Ecosystem</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            More than just developers, we are community organizers and consultants committed to fostering innovation through structured, high-impact project delivery.
+                        </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-5 group">
+                        <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0 group-hover:bg-primary transition-colors duration-300">
+                        <i class="ri-customer-service-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">End-to-End Partnership</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            From initial branding and business registration to continuous 24/7 technical support, we manage the lifecycle of your digital enterprise.
+                        </p>
+                        </div>
+                    </div>
+                    </div>
+
+                    <div class="mt-12">
+                    <a href="/about" class="bg-primary text-white px-8 py-4 rounded-button font-bold hover:bg-blue-700 transition-all shadow-lg shadow-primary/25">
+                        Learn More About Our Journey
+                    </a>
+                    </div>
+                </div>
+                
+                </div>
+            </div>
+        </section>
+
+        <!-- Success stories section -->
+        <section id="testimonials" class="py-24 bg-slate-50">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center mb-20">
+                <h2 class="text-primary font-semibold tracking-wide uppercase text-sm mb-3">Impact & Results</h2>
+                <h3 class="text-4xl font-extrabold text-gray-900 mb-6">Success Stories</h3>
+                <p class="text-lg text-gray-600">
+                    We measure our success by the growth and digital transformation of the organizations we partner with.
+                </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-8 rounded-md shadow-sm border border-gray-100 flex flex-col hover:shadow-md transition-shadow">
+                    <div class="mb-6 text-primary/20">
+                    <i class="ri-double-quotes-l text-5xl"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-8 flex-grow italic">
+                    "The cloud solutions provided transformed our infrastructure, resulting in <span class="text-primary font-bold">40% improved efficiency</span> and significant cost savings across our multipurpose operations."
+                    </p>
+                    <div class="flex items-center pt-6 border-t border-gray-50">
+                    <img src="https://public.readdy.ai/ai/img_res/0533f7f590e5ca6f851167874daa0a96.jpg" alt="Ilechukwu Aldrich-Bennet" class="w-14 h-14 rounded-full object-cover border-2 border-primary/10">
+                    <div class="ml-4">
+                        <h4 class="font-bold text-gray-900 text-sm">Ilechukwu Aldrich-Bennet</h4>
+                        <p class="text-xs text-primary font-medium mb-1">President</p>
+                        <p class="text-[10px] text-gray-400 uppercase tracking-tighter">State House Co-operative Society</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-md shadow-sm border border-gray-100 flex flex-col hover:shadow-md transition-shadow">
+                    <div class="mb-6 text-primary/20">
+                    <i class="ri-double-quotes-l text-5xl"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-8 flex-grow italic">
+                    "The mobile banking solution has <span class="text-primary font-bold">revolutionized</span> how we serve our customers. The integration of modern fintech protocols was seamless and highly professional."
+                    </p>
+                    <div class="flex items-center pt-6 border-t border-gray-50">
+                    <img src="https://public.readdy.ai/ai/img_res/6ae9db9d96e7dc33f51de93b3f338508.jpg" alt="Mr. Peter Ogundayo" class="w-14 h-14 rounded-full object-cover border-2 border-primary/10">
+                    <div class="ml-4">
+                        <h4 class="font-bold text-gray-900 text-sm">Mr. Peter Ogundayo</h4>
+                        <p class="text-xs text-primary font-medium mb-1">Business Development Manager</p>
+                        <p class="text-[10px] text-gray-400 uppercase tracking-tighter">Fair Money Microfinance Bank</p>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-md shadow-sm border border-gray-100 flex flex-col hover:shadow-md transition-shadow">
+                    <div class="mb-6 text-primary/20">
+                    <i class="ri-double-quotes-l text-5xl"></i>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed mb-8 flex-grow italic text-sm">
+                    "The School Management System boosted overall productivity by decreasing record maintenance time and <span class="text-primary font-bold">increasing data accuracy</span>. It has truly streamlined our administrative tasks."
+                    </p>
+                    <div class="flex items-center pt-6 border-t border-gray-50">
+                    <img src="https://public.readdy.ai/ai/img_res/a2a9d746a96996bc6086092a09079ed0.jpg" alt="Mr. Andrew Williams" class="w-14 h-14 rounded-full object-cover border-2 border-primary/10">
+                    <div class="ml-4">
+                        <h4 class="font-bold text-gray-900 text-sm">Mr. Andrew Williams</h4>
+                        <p class="text-xs text-primary font-medium mb-1">Principal</p>
+                        <p class="text-[10px] text-gray-400 uppercase tracking-tighter">The Regent School, Abuja</p>
+                    </div>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <div class="lg:pr-10">
+                    <h2 class="text-primary font-semibold tracking-wide uppercase text-sm mb-3">Reach Out</h2>
+                    <h3 class="text-4xl font-extrabold text-gray-900 mb-6">Let's Build Something Exceptional</h3>
+                    <p class="text-lg text-gray-600 mb-10 leading-relaxed">
+                    Ready to transform your business infrastructure? Whether you have a specific project in mind or just want to explore the possibilities, our team is ready to assist.
+                    </p>
+
+                    <div class="space-y-8">
+                    <div class="flex items-start space-x-5">
+                        <div class="w-12 h-12 bg-primary/5 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-map-pin-2-fill text-primary text-2xl"></i>
+                        </div>
+                        <div>
+                        <h4 class="font-bold text-gray-900 text-lg mb-1">Our Headquarters</h4>
+                        <p class="text-gray-600 leading-snug">
+                            Suite BE 12, APO Sparklight Mall, Durumi 2,<br>
+                            Opposite Living Faith Church, Abuja, Nigeria
+                        </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-5">
+                        <div class="w-12 h-12 bg-primary/5 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-phone-fill text-primary text-2xl"></i>
+                        </div>
+                        <div>
+                        <h4 class="font-bold text-gray-900 text-lg mb-1">Direct Lines</h4>
+                        <p class="text-gray-600">+234 (814) 214 7697</p>
+                        <p class="text-gray-600">+234 (805) 561 5967</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-5">
+                        <div class="w-12 h-12 bg-primary/5 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-mail-open-fill text-primary text-2xl"></i>
+                        </div>
+                        <div>
+                        <h4 class="font-bold text-gray-900 text-lg mb-1">Email Correspondence</h4>
+                        <a href="mailto:enquiry@wcsltd.com.ng" class="text-primary hover:underline font-medium">enquiry@wcsltd.com.ng</a>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 p-8 md:p-10 rounded-lg border border-slate-100 shadow-sm">
+                    <form action="https://wcsltd.com.ng/send_email.php" method="POST" class="space-y-5">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-tight" for="name">Full Name</label>
+                        <input type="text" id="name" name="name" 
+                            class="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all transition-duration-200" 
+                            placeholder="John Doe" required>
+                        </div>
+                        <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-tight" for="email">Email Address</label>
+                        <input type="email" id="email" name="email" 
+                            class="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all transition-duration-200" 
+                            placeholder="john@example.com" required>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-tight" for="subject">Project Type</label>
+                        <select id="subject" name="subject" class="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all transition-duration-200">
+                        <option>Web Engineering</option>
+                        <option>Mobile Development</option>
+                        <option>Cloud Infrastructure</option>
+                        <option>Other Services</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-bold text-gray-700 mb-2 uppercase tracking-tight" for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" 
+                        class="w-full px-4 py-3 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all transition-duration-200" 
+                        placeholder="Tell us about your project goals..." required></textarea>
+                    </div>
+                    <button type="submit" 
+                        class="w-full bg-primary text-white font-bold py-4 rounded-button hover:bg-blue-700 transition-all shadow-lg shadow-primary/20 flex items-center justify-center space-x-2">
+                        <span>Send Project Inquiry</span>
+                        <i class="ri-send-plane-fill"></i>
+                    </button>
+                    </form>
+                </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <?php include 'footer.php'; ?>
+<?php include 'script.php'; ?>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script>
-tailwind.config = {
-theme: {
-extend: {
-colors: {
-primary: '#0062FF',
-secondary: '#00C9A7'
-},
-borderRadius: {
-'none': '0px',
-'sm': '4px',
-DEFAULT: '8px',
-'md': '12px',
-'lg': '16px',
-'xl': '20px',
-'2xl': '24px',
-'3xl': '32px',
-'full': '9999px',
-'button': '8px'
-}
-}
-}
-}
-</script>
-<style>
-:where([class^="ri-"])::before { content: "\f3c2"; }
-.hero-section {
-background-image: url('https://public.readdy.ai/ai/img_res/0c40054014fcc6a02f828ddf5b36384b.jpg');
-background-size: cover;
-background-position: center;
-}
-.service-card:hover {
-transform: translateY(-5px);
-transition: all 0.3s ease;
-}
-</style>
-</head>
-<body class="bg-white font-['Inter']">
-<header class="fixed w-full bg-white/90 backdrop-blur-sm z-50 shadow-sm">
-<meta name="description" content="Walpberry Consulting Services provides digital solutions including ERP, ECM, SaaS platforms, software development, cloud services and training for businesses in Africa.">
-<meta name="keywords" content="software development, ECM, ERP, business solutions, cloud services, Nigeria IT consulting">
-<meta name="author" content="Walpberry Consulting Services Limited">
-<meta property="og:title" content="Walpberry Consulting Services Limited">
-<meta property="og:description" content="Transforming businesses through technology innovation">
-<meta property="og:image" content="IMAGE URL">
-<meta property="og:type" content="website">
-<nav class="container mx-auto px-6 py-4">
-<div class="flex items-center justify-between">
-<div class="flex items-center">
-<a href="#" class="h-8"><img src="https://static.readdy.ai/image/82c6820a3347ae2b6ddf9b25c3ea6456/464d23c3d19158d3ed914a085702dd30.png" alt="logo" class="h-full"></a>
-</div>
-<div class="hidden md:flex items-center justify-center space-x-1 md:space-x-8">
-<a href="services.php" class="text-gray-700 text-[12px] md:text-[16px] hover:text-primary">Services</a>
-<a href="products.php" class="text-gray-700 text-[12px] md:text-[16px] hover:text-primary">Products</a>
-<a href="about.php" class="text-gray-700 text-[12px] md:text-[16px]  hover:text-primary">About</a>
-<a href="contact.php" class="text-gray-700 text-[12px] md:text-[16px] hover:text-primary">Contact</a>
-<a href="portal.php" class="text-gray-700 text-[12px] md:text-[16px] hover:text-primary">Client Portal</a>
-<a href="contact.php" class="flex self-center w-fit bg-primary text-white text-[12px] md:text-[16px] px-1 md:px-6 py-1 md:py-2 !rounded-button hover:bg-primary/90 cursor-pointer">Get a Quote</a>
-</div>
-<button class="md:hidden w-10 h-10 flex items-center justify-center">
-<i class="ri-menu-line text-2xl"></i>
-<!-- Navigation Menu -->
-      <nav class="hidden md:flex items-center gap-8">
-        <a href="services.php" class="hover:text-primary">Services</a>
-        <a href="products.php" class="hover:text-primary">Products</a>
-        <a href="about.php" class="hover:text-primary">About</a>
-        <a href="contact.php" class="hover:text-primary">Contact</a>
-        <a href="portal.php" class="hover:text-primary">Client Portal</a>
-        <a href="contact.php" class="btn-primary">Get a Quote</a>
-      </nav>
-
-      <!-- Mobile Toggle -->
-      <button id="mobile-toggle" class="md:hidden w-10 h-10 flex items-center justify-center">
-        <i class="ri-menu-line text-2xl"></i>
-      </button>
-    </div>
-
-    <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden bg-white py-4 space-y-4 text-center md:hidden shadow-lg">
-      <a href="services.php" class="block hover:text-primary">Services</a>
-      <a href="products.php" class="block hover:text-primary">Products</a>
-      <a href="about.php" class="block hover:text-primary">About</a>
-      <a href="contact.php" class="block hover:text-primary">Contact</a>
-      <a href="portal.php" class="block hover:text-primary">Client Portal</a>
-      <a href="contact.php" class="btn-primary text-center mx-auto block w-max">Get a Quote</a>
-    </div>
-</button>
-</div>
-</nav>
-</header>
-<main>
-<section class="hero-section min-h-screen flex items-center pt-16">
-<div class="container mx-auto px-6">
-<div class="max-w-2xl bg-white/90 backdrop-blur-sm p-12 rounded-lg">
-<h1 class="text-5xl font-bold text-gray-900 mb-6">Transform Your Business with Digital Innovation</h1>
-<p class="text-xl text-gray-700 mb-8">Empowering businesses through cutting-edge technology solutions and expert consulting services.</p>
-<div class="flex space-x-4">
-<a href="#contact" class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 cursor-pointer">Get Started</a>
-   <a href="#products" class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 cursor-pointer">Learn More</a>
-
-</div>
-</div>
-</div>
-</section>
-<section id="services" class="py-20 bg-gray-50">
-<div class="container mx-auto px-6">
-<div class="text-center mb-16">
-<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Services</h2>
-<p class="text-xl text-gray-600">Comprehensive solutions tailored to your business needs</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<div class="service-card bg-white p-8 rounded-lg shadow-sm hover:shadow-lg cursor-pointer">
-<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-<i class="ri-code-line text-primary text-3xl"></i>
-</div>
-<h3 class="text-xl font-semibold text-gray-900 mb-4">Website Development</h3>
-<p class="text-gray-600">Custom-built websites that drive results and enhance your digital presence.</p>
-</div>
-<div class="service-card bg-white p-8 rounded-lg shadow-sm hover:shadow-lg cursor-pointer">
-<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-<i class="ri-cloud-line text-primary text-3xl"></i>
-</div>
-<h3 class="text-xl font-semibold text-gray-900 mb-4">Cloud Services</h3>
-<p class="text-gray-600">Scalable cloud solutions for modern business infrastructure needs.</p>
-</div>
-<div class="service-card bg-white p-8 rounded-lg shadow-sm hover:shadow-lg cursor-pointer">
-<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-<i class="ri-smartphone-line text-primary text-3xl"></i>
-</div>
-<h3 class="text-xl font-semibold text-gray-900 mb-4">Mobile Development</h3>
-<p class="text-gray-600">Native and cross-platform mobile applications for iOS and Android.</p>
-</div>
-<div class="service-card bg-white p-8 rounded-lg shadow-sm hover:shadow-lg cursor-pointer">
-<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-<i class="ri-database-2-line text-primary text-3xl"></i>
-</div>
-<h3 class="text-xl font-semibold text-gray-900 mb-4">Data Analytics</h3>
-<p class="text-gray-600">Transform your data into actionable insights with advanced analytics.</p>
-</div>
-<div class="service-card bg-white p-8 rounded-lg shadow-sm hover:shadow-lg cursor-pointer">
-<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-<i class="ri-customer-service-2-line text-primary text-3xl"></i>
-</div>
-<h3 class="text-xl font-semibold text-gray-900 mb-4">Training and Support Services</h3>
-<p class="text-gray-600">User training for EDMS, ECM, and ERP systems,technical support and Documentation and helpdesk services.</p>
-</div>
-<div class="service-card bg-white p-8 rounded-lg shadow-sm hover:shadow-lg cursor-pointer">
-<div class="w-16 h-16 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
-<i class="ri-shield-line text-primary text-3xl"></i>
-</div>
-<h3 class="text-xl font-semibold text-gray-900 mb-4">Security Solutions</h3>
-<p class="text-gray-600">Comprehensive security systems and surveillance solutions.</p>
-</div>
-</div>
-</div>
-</section>
-<section id="products" class="py-20 bg-gray-50">
-<div class="container mx-auto px-6">
-<div class="text-center mb-16">
-<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Products</h2>
-<p class="text-xl text-gray-600">Innovative solutions designed for modern businesses</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/8b550cad8c53f4fc562ca9b70db264a9.jpg" alt="E-commerce Platform" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">E-commerce Platform</h3>
-<p class="text-gray-600 mb-4">A comprehensive solution for online businesses with integrated payment gateways and inventory management.</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $1,400/yr</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/43611587787cab12483be247f8debb62.jpg" alt="Loan Platform" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Loan Platform/ Banking Applications </h3>
-<p class="text-gray-600 mb-4">Seamless lending platform with budpay, etransact and remita integration for web and mobile.</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $1,400/yr</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/ddabb6fc77ca1a29f4643d8c4610d02a.jpg" alt="Logic Invoice" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Logic Invoice</h3>
-<p class="text-gray-600 mb-4">Smart invoicing solution with automated billing, payment tracking and financial reporting.</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $100/mo</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/574585a8d8985f0c6c232eed9d6c47e4.jpg" alt="School Management" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">School Management</h3>
-<p class="text-gray-600 mb-4">All-in-one platform for educational institutions with attendance, grades and resource management.</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $1,400/yr</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/9d359bf884aa5ef6e77109b05c5b936b.jpg" alt="Enterprise Content Management (ECM)" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Enterprise Content Management (ECM)</h3>
-<p class="text-gray-600 mb-4">Implementation and support for Laserfiche ECM solutions,Tailored ECM setups for public and private sector organizations</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $150/mo</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/e7a06c2e3008971343571f6dfbbf0206.jpg" alt="ERP & ECM" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">ERP & ECM</h3>
-<p class="text-gray-600 mb-4">Deployment and customization of ERP platforms,Integration of ERP with EDMS/ECM for unified business management and Industry-specific ERP modules (Finance, HR, Supply Chain, etc.)</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $599/mo</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/6ec008417ae50889e6377cb5ba6df295.jpg" alt="Project Management" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Project Management</h3>
-<p class="text-gray-600 mb-4">Powerful tool for managing projects with task tracking and team collaboration features.</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Starting at $186/mo</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-<div class="bg-white rounded-lg overflow-hidden shadow-sm group hover:shadow-lg transition-all duration-300">
-<img src="https://public.readdy.ai/ai/img_res/20c94cb620aec9e7494c670295063f67.jpg" alt="Management Consulting" class="w-full h-48 object-cover">
-<div class="p-6">
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Management Consulting</h3>
-<p class="text-gray-600 mb-4">Expert consulting services to drive business success through strategic planning and implementation.</p>
-<div class="flex justify-between items-center">
-<span class="text-primary font-semibold">Custom Quote</span>
-<button class="bg-primary text-white px-4 py-2 !rounded-button hover:bg-primary/90">Learn More</button>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section id="about" class="py-20">
-<div class="container mx-auto px-6">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-<div>
-<img src="https://public.readdy.ai/ai/img_res/fd7108d26e12ee1a32733ebb93f0a3b9.jpg" alt="About Us" class="rounded-lg shadow-lg">
-</div>
-<div>
-<h2 class="text-4xl font-bold text-gray-900 mb-6">Why Choose Walpberry</h2>
-<div class="space-y-6">
-<div class="flex items-start space-x-4">
-<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-<i class="ri-award-line text-primary text-2xl"></i>
-</div>
-<div>
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Industry Expertise</h3>
-<p class="text-gray-600">Over 15 years of experience in delivering innovative solutions across industries.</p>
-</div>
-</div>
-<div class="flex items-start space-x-4">
-<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-<i class="ri-team-line text-primary text-2xl"></i>
-</div>
-<div>
-<h3 class="text-xl font-semibold text-gray-900 mb-2">Dedicated Team</h3>
-<p class="text-gray-600">Expert professionals committed to delivering excellence in every project.</p>
-</div>
-</div>
-<div class="flex items-start space-x-4">
-<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
-<i class="ri-customer-service-line text-primary text-2xl"></i>
-</div>
-<div>
-<h3 class="text-xl font-semibold text-gray-900 mb-2">24/7 Support</h3>
-<p class="text-gray-600">Round-the-clock assistance ensuring your business never stops.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<section class="py-20 bg-gray-50">
-<div class="container mx-auto px-6">
-<div class="text-center mb-16">
-<h2 class="text-4xl font-bold text-gray-900 mb-4">Our Success Stories</h2>
-<p class="text-xl text-gray-600">See how we've helped businesses achieve their goals</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<div class="bg-white p-8 rounded-lg shadow-sm">
-<div class="flex items-center mb-6">
-<img src="https://public.readdy.ai/ai/img_res/0533f7f590e5ca6f851167874daa0a96.jpg" alt="Client" class="w-12 h-12 rounded-full">
-<div class="ml-4">
-<h4 class="font-semibold text-gray-900">State House Multipurpose Co-operative Society Limited</h4>
-<p class="text-gray-600">President, Ilechukwu Aldrich-Bennet</p>
-</div>
-</div>
-<p class="text-gray-700">"Walpberry's cloud solutions transformed our infrastructure, resulting in 40% improved efficiency and significant cost savings."</p>
-</div>
-<div class="bg-white p-8 rounded-lg shadow-sm">
-<div class="flex items-center mb-6">
-<img src="https://public.readdy.ai/ai/img_res/6ae9db9d96e7dc33f51de93b3f338508.jpg" alt="Client" class="w-12 h-12 rounded-full">
-<div class="ml-4">
-<h4 class="font-semibold text-gray-900">Fair Money Micro Finance Bank</h4>
-<p class="text-gray-600">BDM, Mr. Peter Ogundayo</p>
-</div>
-</div>
-<p class="text-gray-700">"The mobile banking solution developed by Walpberry has revolutionized how we serve our customers."</p>
-</div>
-<div class="bg-white p-8 rounded-lg shadow-sm">
-<div class="flex items-center mb-6">
-<img src="https://public.readdy.ai/ai/img_res/a2a9d746a96996bc6086092a09079ed0.jpg" alt="Client" class="w-12 h-12 rounded-full">
-<div class="ml-4">
-<h4 class="font-semibold text-gray-900">The Regent School, Abuja</h4>
-<p class="text-gray-600">Mr. Andrew Williams. Principal</p>
-</div>
-</div>
-<p class="text-gray-700">"I am incredibly impressed with Walpberry School Management System. It has streamlined our administrative tasks, enhanced communication. It has boosted the overall productivity of the school by decreasing the time to maintain records and increase accuracy in data organization."</p>
-</div>
-</div>
-</div>
-</section>
-<section id="contact" class="py-20">
-<div class="container mx-auto px-6">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-<div>
-<h2 class="text-4xl font-bold text-gray-900 mb-6">Get in Touch</h2>
-<p class="text-xl text-gray-600 mb-8">Ready to transform your business? Let's talk about your project.</p>
-<div class="space-y-6">
-<div class="flex items-center space-x-4">
-<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
-<i class="ri-map-pin-line text-primary text-2xl"></i>
-</div>
-<div>
-<h3 class="font-semibold text-gray-900">Visit Us</h3>
-<p class="text-gray-600">Suite BE 12, APO Sparklight Mall, Durumi 2, Opposite Living Faith Church, Abuja</p>
-</div>
-</div>
-<div class="flex items-center space-x-4">
-<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
-<i class="ri-phone-line text-primary text-2xl"></i>
-</div>
-<div>
-<h3 class="font-semibold text-gray-900">Call Us</h3>
-<p class="text-gray-600">+234 (814) 214 7697, +234 (805) 561 5967</p>
-</div>
-</div>
-<div class="flex items-center space-x-4">
-<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
-<i class="ri-mail-line text-primary text-2xl"></i>
-</div>
-<div>
-<h3 class="font-semibold text-gray-900">Email Us</h3>
-<p class="text-gray-600">enquiry@wcsltd.com.ng</p>
-</div>
-</div>
-</div>
-</div>
-<form action="https://wcsltd.com.ng/send_email.php" method="POST" class="space-y-6">
-    <div>
-        <label class="block text-gray-700 mb-2" for="name">Name</label>
-        <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-primary" placeholder="Your name" required>
-    </div>
-    <div>
-        <label class="block text-gray-700 mb-2" for="email">Email</label>
-        <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-primary" placeholder="Your email" required>
-    </div>
-    <div>
-        <label class="block text-gray-700 mb-2" for="message">Message</label>
-        <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:border-primary" placeholder="Your message" required></textarea>
-    </div>
-    <button type="submit" class="w-full bg-primary text-white py-3 !rounded-button hover:bg-primary/90 cursor-pointer">Send Message</button>
-</form>
-</div>
-</div>
-</section>
-</main>
-<footer class="bg-gray-900 text-white py-12">
-<div class="container mx-auto px-6">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-<div>
-<h3 class="h-6 mb-6"><img src="https://static.readdy.ai/image/82c6820a3347ae2b6ddf9b25c3ea6456/464d23c3d19158d3ed914a085702dd30.png" alt="logo" class="h-full"></h3>
-<p class="text-gray-400">Empowering businesses through innovative technology solutions.</p>
-</div>
-<div>
-<h4 class="font-semibold mb-6">Quick Links</h4>
-<ul class="space-y-3">
-<li><a href="#" class="text-gray-400 hover:text-white">Services</a></li>
-<li><a href="#" class="text-gray-400 hover:text-white">About Us</a></li>
-<li><a href="#" class="text-gray-400 hover:text-white">Contact</a></li>
-<li><a href="#" class="text-gray-400 hover:text-white">Client Portal</a></li>
-</ul>
-</div>
-<div>
-<h4 class="font-semibold mb-6">Services</h4>
-<ul class="space-y-3">
-<li><a href="#" class="text-gray-400 hover:text-white">Web Development</a></li>
-<li><a href="#" class="text-gray-400 hover:text-white">Cloud Services</a></li>
-<li><a href="#" class="text-gray-400 hover:text-white">Mobile Apps</a></li>
-<li><a href="#" class="text-gray-400 hover:text-white">Data Analytics</a></li>
-</ul>
-</div>
-<div>
-<h4 class="font-semibold mb-6">Newsletter</h4>
-<p class="text-gray-400 mb-4">Subscribe to our newsletter for updates.</p>
-<form class="flex">
-<input type="email" class="flex-1 px-4 py-2 rounded-l-lg focus:outline-none" placeholder="Your email" size="13">
-<button type="submit" class="bg-primary px-6 py-2 rounded-r-lg hover:bg-primary/90 cursor-pointer">Subscribe</button>
-</form>
-</div>
-</div>
-<div class="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
-<p class="text-gray-400">&copy; 2025 Walpberry. All rights reserved.</p>
-<div class="flex space-x-6 mt-4 md:mt-0">
-<a href="#" class="text-gray-400 hover:text-white">
-<i class="ri-facebook-fill text-xl"></i>
-</a>
-<a href="#" class="text-gray-400 hover:text-white">
-<i class="ri-twitter-fill text-xl"></i>
-</a>
-<a href="#" class="text-gray-400 hover:text-white">
-<i class="ri-linkedin-fill text-xl"></i>
-</a>
-<a href="#" class="text-gray-400 hover:text-white">
-<i class="ri-instagram-fill text-xl"></i>
-</a>
-</div>
-</div>
-</div>
-</footer>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-const mobileMenuBtn = document.querySelector('button.md\\:hidden');
-const nav = document.querySelector('.md\\:flex');
-mobileMenuBtn.addEventListener('click', function() {
-nav.classList.toggle('hidden');
-});
-const productButtons = document.querySelectorAll('#products button');
-productButtons.forEach(button => {
-button.addEventListener('click', function() {
-const productName = this.closest('.bg-white').querySelector('h3').textContent;
-const productPrice = this.closest('.bg-white').querySelector('.text-primary').textContent;
-const modal = document.createElement('div');
-modal.className = 'fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50';
-modal.innerHTML = `
-<div class="bg-white p-8 rounded-lg max-w-md w-full mx-4">
-<h3 class="text-2xl font-bold mb-4">Learn More About ${productName}</h3>
-<p class="text-gray-600 mb-4">Thank you for your interest in ${productName}. Our team will contact you with more information about pricing and features.</p>
-<p class="text-primary font-semibold mb-6">${productPrice}</p>
-<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-primary/90 w-full">Close</button>
-</div>
-`;
-document.body.appendChild(modal);
-modal.querySelector('button').onclick = () => modal.remove();
-});
-});
-const form = document.querySelector('form');
-form.addEventListener('submit', function(e) {
-e.preventDefault();
-const formData = new FormData(form);
-console.log('Form submitted:', Object.fromEntries(formData));
-form.reset();
-});
-});
-</script>
+      new Swiper(".heroSwiper", {
+        loop: true,
+        effect: "fade",
+        speed: 1200,
+        autoplay: {
+          delay: 6000,
+          pauseOnMouseEnter: true,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
 </body>
 </html>

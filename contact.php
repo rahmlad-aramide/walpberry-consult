@@ -1,56 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
 <?php include 'header.php'; ?>
+<body class="bg-white text-dark">
+<?php include 'navigation.php'; ?>
 
 <!-- Contact Section -->
-<section class="contact-section" style="padding: 60px 0; background-color: #ffffff; font-family: 'Segoe UI', sans-serif;">
-  <div class="container" style="max-width: 1200px; margin: auto; padding: 0 20px;">
-    <div class="section-title" style="text-align: center; margin-bottom: 40px;">
-      <h2 style="font-size: 36px; color: #222;">Get in Touch</h2>
-      <p style="font-size: 18px; color: #555;">Ready to transform your business? Let's talk about your project.</p>
+<section id="contact-page" class="py-24 bg-white">
+  <div class="container mx-auto px-6">
+    <div class="max-w-3xl mx-auto text-center mb-16">
+      <h2 class="text-primary font-bold tracking-tight uppercase text-sm mb-4">Contact Us</h2>
+      <h3 class="text-4xl font-extrabold text-gray-900 mb-6">Let's Discuss Your Next Big Idea</h3>
+      <p class="text-lg text-gray-600">Ready to transform your business? Our team is standing by to provide expert consultation and technical support.</p>
     </div>
 
     <?php if (isset($_GET['success']) && $_GET['success'] == 'true'): ?>
-      <div style="padding: 15px; background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; border-radius: 5px; margin-bottom: 20px; text-align: center;">
-        ✅ Your message has been sent successfully!
+      <div class="max-w-4xl mx-auto mb-10 p-4 bg-green-50 border border-green-200 text-green-700 rounded-lg flex items-center justify-center space-x-3 shadow-sm">
+        <i class="ri-checkbox-circle-fill text-xl"></i>
+        <span class="font-medium">Your message has been sent successfully! We'll be in touch shortly.</span>
       </div>
     <?php endif; ?>
 
-    <div class="contact-content" style="display: flex; flex-wrap: wrap; gap: 40px;">
-      <!-- Contact Form -->
-      <div class="contact-form" style="flex: 1; min-width: 300px;">
-        <form action="send_message.php" method="post">
-          <input type="text" name="name" placeholder="Your Name" required style="width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
-          <input type="email" name="email" placeholder="Your Email" required pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="Enter a valid email address" style="width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
-          <textarea name="message" placeholder="Your Message" rows="6" required style="width: 100%; padding: 15px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;"></textarea>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      
+      <div class="lg:col-span-7 bg-slate-50 p-8 md:p-12 rounded-lg border border-slate-100 shadow-sm">
+        <form action="send_message.php" method="post" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-2">
+              <label class="text-sm font-bold text-gray-700 uppercase" for="name">Full Name</label>
+              <input type="text" name="name" id="name" placeholder="John Doe" required 
+                class="w-full px-4 py-4 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
+            </div>
+            <div class="space-y-2">
+              <label class="text-sm font-bold text-gray-700 uppercase" for="email">Email Address</label>
+              <input type="email" name="email" id="email" placeholder="john@example.com" required 
+                class="w-full px-4 py-4 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
+            </div>
+          </div>
 
-          <!-- Google reCAPTCHA -->
-          <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
-          <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+          <div class="space-y-2">
+            <label class="text-sm font-bold text-gray-700 uppercase" for="message">Message Details</label>
+            <textarea name="message" id="message" rows="6" placeholder="Tell us about your project or inquiry..." required 
+              class="w-full px-4 py-4 bg-white border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all"></textarea>
+          </div>
 
-          <button type="submit" style="padding: 15px 30px; background-color: #007BFF; color: white; border: none; border-radius: 5px; font-size: 16px; cursor: pointer;">Send Message</button>
+          <div class="py-2">
+            <div class="g-recaptcha" data-sitekey="YOUR_SITE_KEY"></div>
+          </div>
+
+          <button type="submit" class="bg-primary text-white font-bold py-4 px-10 rounded-button hover:bg-blue-700 transition-all shadow-lg shadow-primary/25 flex items-center space-x-2">
+            <span>Send Message</span>
+            <i class="ri-send-plane-fill"></i>
+          </button>
         </form>
       </div>
 
-      <!-- Contact Info + Map -->
-      <div class="contact-info" style="flex: 1; min-width: 300px;">
-        <h4 style="margin-bottom: 15px; font-size: 20px; color: #007BFF;">Visit Us</h4>
-        <p style="margin-bottom: 10px; color: #555;">Suite BE 12, APO Sparklight Mall, Durumi 2, Opposite Living Faith Church, Abuja</p>
+      <div class="lg:col-span-5 space-y-10">
+        
+        <div class="bg-white p-8 rounded-lg border border-gray-100 shadow-sm space-y-8">
+          <div class="flex items-start space-x-4">
+            <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="ri-map-pin-fill text-primary text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-900 mb-1">Visit Our Office</h4>
+              <p class="text-gray-600 text-sm leading-relaxed">
+                Suite BE 12, APO Sparklight Mall, Durumi 2,<br>
+                Opposite Living Faith Church, Abuja, Nigeria.
+              </p>
+            </div>
+          </div>
 
-        <h4 style="margin-top: 20px; margin-bottom: 15px; font-size: 20px; color: #007BFF;">Call Us</h4>
-        <p style="margin-bottom: 10px; color: #555;">+234 (814) 214 7697, +234 (805) 561 5967</p>
+          <div class="flex items-start space-x-4">
+            <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="ri-phone-fill text-primary text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-900 mb-1">Call for Inquiry</h4>
+              <p class="text-gray-600 text-sm">+234 (814) 214 7697</p>
+              <p class="text-gray-600 text-sm">+234 (805) 561 5967</p>
+            </div>
+          </div>
 
-        <h4 style="margin-top: 20px; margin-bottom: 15px; font-size: 20px; color: #007BFF;">Email Us</h4>
-        <p style="margin-bottom: 10px; color: #555;">enquiry@wcsltd.com.ng</p>
+          <div class="flex items-start space-x-4">
+            <div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+              <i class="ri-mail-fill text-primary text-xl"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-900 mb-1">Email Us</h4>
+              <a href="mailto:enquiry@wcsltd.com.ng" class="text-primary text-sm hover:underline font-medium">enquiry@wcsltd.com.ng</a>
+            </div>
+          </div>
+        </div>
 
-        <!-- Google Map -->
-        <div style="margin-top: 30px;">
+        <div class="w-full h-72 rounded-lg overflow-hidden shadow-md border border-gray-200">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3939.5813849899816!2d7.46436177457633!3d9.01432128850747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e7546d263dca1%3A0x2a9f7852d7c8d823!2sSparklight%20Mall!5e0!3m2!1sen!2sng!4v1712222220000!5m2!1sen!2sng"
-            width="100%" height="250" style="border:0; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.5103382319735!2d7.471211174135578!3d9.017122489176584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104e0d777a8ae205%3A0xe02664fb7d99f529!2sSparklight%20plaza!5e0!3m2!1sen!2sng!4v1771519379122!5m2!1sen!2sng"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
           </iframe>
         </div>
       </div>
+
     </div>
   </div>
 </section>
 
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
 <?php include 'footer.php'; ?>
+<?php include 'script.php'; ?>
+</body>
+</html>
