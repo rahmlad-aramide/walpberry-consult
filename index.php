@@ -151,80 +151,102 @@
         <section id="services" class="py-24 bg-slate-50">
             <div class="container mx-auto px-6">
                 <div class="max-w-3xl mx-auto text-center mb-20">
-                <h2 class="text-primary font-semibold tracking-wide uppercase text-sm mb-3">What We Do</h2>
-                <h3 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6">Expert Solutions for the Digital Age</h3>
-                <p class="text-lg text-slate-600 leading-relaxed">
-                    From conceptualization to deployment, we bridge the gap between complex ideas and seamless digital experiences.
-                </p>
+                    <h2 class="text-primary font-semibold tracking-wide uppercase text-sm mb-3">Our Expertise</h2>
+                    <h3 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6">Comprehensive Tech Solutions</h3>
+                    <p class="text-lg text-slate-600 leading-relaxed">
+                        Empowering businesses with cutting-edge development, infrastructure, and strategic consulting.
+                    </p>
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-                
-                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                    <i class="ri-code-s-slash-line text-primary text-3xl group-hover:text-white"></i>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-global-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Web Development</h4>
+                        <p class="text-slate-600 text-sm mb-4">Crafting responsive, high-performance websites and platforms tailored to your brand identity.</p>
                     </div>
-                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Web Engineering</h4>
-                    <p class="text-slate-600 mb-6">High-performance, scalable web applications built with modern frontend frameworks and robust architectures.</p>
-                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
-                    Learn More <i class="ri-arrow-right-line ml-2"></i>
-                    </a>
-                </div>
 
-                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                    <i class="ri-smartphone-line text-primary text-3xl group-hover:text-white"></i>
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-code-box-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Software Development</h4>
+                        <p class="text-slate-600 text-sm mb-4">Custom enterprise software solutions designed to streamline complex business workflows.</p>
                     </div>
-                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Mobile Solutions</h4>
-                    <p class="text-slate-600 mb-6">Delivering seamless iOS and Android experiences through native and cross-platform mobile development.</p>
-                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
-                    Learn More <i class="ri-arrow-right-line ml-2"></i>
-                    </a>
-                </div>
 
-                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                    <i class="ri-cloud-windy-line text-primary text-3xl group-hover:text-white"></i>
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-cloud-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">IoT & Cloud Services</h4>
+                        <p class="text-slate-600 text-sm mb-4">Connecting devices and scaling infrastructure with secure, real-time cloud architecture.</p>
                     </div>
-                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Cloud Services</h4>
-                    <p class="text-slate-600 mb-6">Modernizing business infrastructure with secure, scalable, and cost-effective cloud deployments.</p>
-                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
-                    Learn More <i class="ri-arrow-right-line ml-2"></i>
-                    </a>
-                </div>
 
-                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                    <i class="ri-bar-chart-box-line text-primary text-3xl group-hover:text-white"></i>
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-flask-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">ITES R&D Services</h4>
+                        <p class="text-slate-600 text-sm mb-4">Innovation-driven Research and Development for IT-Enabled Services and emerging tech.</p>
                     </div>
-                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Data Analytics</h4>
-                    <p class="text-slate-600 mb-6">Turning raw data into actionable business intelligence through advanced visualization and analysis.</p>
-                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
-                    Learn More <i class="ri-arrow-right-line ml-2"></i>
-                    </a>
-                </div>
 
-                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                    <i class="ri-service-line text-primary text-3xl group-hover:text-white"></i>
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-briefcase-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">HR & Management</h4>
+                        <p class="text-slate-600 text-sm mb-4">Optimizing workforce productivity and organizational strategy through expert consulting.</p>
                     </div>
-                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Technical Training</h4>
-                    <p class="text-slate-600 mb-6">Specialized training for ERP/ECM systems, technical documentation, and dedicated helpdesk support.</p>
-                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
-                    Learn More <i class="ri-arrow-right-line ml-2"></i>
-                    </a>
-                </div>
 
-                <div class="group relative bg-white p-10 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
-                    <div class="w-14 h-14 bg-indigo-50 rounded-xl flex items-center justify-center mb-8 group-hover:bg-primary transition-colors duration-300">
-                    <i class="ri-shield-keyhole-line text-primary text-3xl group-hover:text-white"></i>
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-smartphone-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Android & iOS App</h4>
+                        <p class="text-slate-600 text-sm mb-4">Building high-performance native and cross-platform mobile applications for all devices.</p>
                     </div>
-                    <h4 class="text-2xl font-bold text-slate-900 mb-4">Security Systems</h4>
-                    <p class="text-slate-600 mb-6">Ensuring digital and physical safety through comprehensive surveillance and cybersecurity measures.</p>
-                    <a href="/services.php" class="text-primary font-medium inline-flex items-center group-hover:translate-x-2 transition-transform">
-                    Learn More <i class="ri-arrow-right-line ml-2"></i>
-                    </a>
-                </div>
+
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-bank-card-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Banking App Solutions</h4>
+                        <p class="text-slate-600 text-sm mb-4">Secure, compliant, and user-centric FinTech solutions for modern digital banking.</p>
+                    </div>
+
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-brain-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Data, AI & ML</h4>
+                        <p class="text-slate-600 text-sm mb-4">Leveraging Artificial Intelligence and Machine Learning to turn data into foresight.</p>
+                    </div>
+
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-customer-service-2-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Customer Support</h4>
+                        <p class="text-slate-600 text-sm mb-4">Professional outsourced helpdesk services to ensure your customers are always heard.</p>
+                    </div>
+
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-node-tree text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Ubuntu Networking</h4>
+                        <p class="text-slate-600 text-sm mb-4">Specialized Linux-based server setup, maintenance, and secure network configuration.</p>
+                    </div>
+
+                    <div class="group relative bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-indigo-500/50 hover:shadow-xl transition-all duration-300 lg:col-span-2">
+                        <div class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center mb-6 group-hover:bg-primary transition-colors duration-300">
+                            <i class="ri-shield-check-line text-primary text-2xl group-hover:text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-slate-900 mb-3">Security & Power Systems</h4>
+                        <p class="text-slate-600 text-sm mb-4">Professional CCTV surveillance installation and robust inverter power backup solutions for uninterrupted operations.</p>
+                    </div>
 
                 </div>
             </div>

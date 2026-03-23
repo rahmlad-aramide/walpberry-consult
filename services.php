@@ -7,33 +7,58 @@
 <?php
   $services = [
     [
-      "title" => "Web Engineering", 
+      "title" => "Web Development Services", 
       "desc" => "Custom-built, high-performance websites and web applications designed to scale with your business growth.",
+      "icon" => "ri-global-line"
+    ],
+    [
+      "title" => "Software Development", 
+      "desc" => "Tailored enterprise software solutions and desktop applications built to optimize specific business workflows.",
       "icon" => "ri-code-box-line"
     ],
     [
-      "title" => "Cloud Infrastructure", 
-      "desc" => "Scalable cloud architecture and migration services to modernize your business operations and reduce overhead.",
+      "title" => "IoT & Cloud Services", 
+      "desc" => "Seamlessly connecting smart devices and scaling infrastructure with secure, real-time cloud architecture.",
       "icon" => "ri-cloud-line"
     ],
     [
-      "title" => "Mobile Development", 
-      "desc" => "Native and cross-platform mobile experiences for iOS and Android that engage users and drive retention.",
+      "title" => "ITES R&D Services", 
+      "desc" => "Specialized Research and Development for IT-Enabled Services to drive innovation and emerging tech adoption.",
+      "icon" => "ri-flask-line"
+    ],
+    [
+      "title" => "HR & Management Consulting", 
+      "desc" => "Strategic workforce optimization and management consulting to improve organizational efficiency and growth.",
+      "icon" => "ri-briefcase-line"
+    ],
+    [
+      "title" => "Android & iOS Development", 
+      "desc" => "High-performance native and cross-platform mobile experiences that engage users and drive retention.",
       "icon" => "ri-smartphone-line"
     ],
     [
-      "title" => "Data Analytics", 
-      "desc" => "Transforming raw data into actionable business intelligence through advanced visualization and analysis.",
-      "icon" => "ri-pie-chart-2-line"
+      "title" => "Banking App Solutions", 
+      "desc" => "Secure, compliant, and user-centric FinTech solutions designed for modern digital banking ecosystems.",
+      "icon" => "ri-bank-card-line"
     ],
     [
-      "title" => "Enterprise Support", 
-      "desc" => "24/7 technical helpdesk, system maintenance, and dedicated training for EDMS, ECM, and ERP systems.",
+      "title" => "Data Analytics, AI & ML", 
+      "desc" => "Transforming raw data into actionable intelligence using advanced Machine Learning and Artificial Intelligence.",
+      "icon" => "ri-brain-line"
+    ],
+    [
+      "title" => "Outsourced Customer Support", 
+      "desc" => "Professional 24/7 helpdesk and customer success services to ensure seamless communication with your clients.",
       "icon" => "ri-customer-service-2-line"
     ],
     [
-      "title" => "Security Solutions", 
-      "desc" => "Comprehensive digital and physical security systems, including surveillance and robust cybersecurity protocols.",
+      "title" => "Ubuntu Networking Services", 
+      "desc" => "Expert Linux-based network configuration, server maintenance, and secure infrastructure management.",
+      "icon" => "ri-node-tree"
+    ],
+    [
+      "title" => "Security & Power Solutions", 
+      "desc" => "Professional CCTV surveillance installation paired with robust inverter systems for uninterrupted security.",
       "icon" => "ri-shield-check-line"
     ]
   ];
